@@ -1,0 +1,115 @@
+name: LaTeX
+description: LaTeX is a document preparation system built on the TeX typesetting system. Authors describe a document's structure with high-level markup, and LaTeX's macros handle layout, cross-references, bibliographies and mathematical notation. It is widely used for academic and technical publishing.
+category: markup
+status: active
+aliases:
+  - LaTeX2e
+file_extensions:
+  - tex
+  - ltx
+  - cls
+  - sty
+  - dtx
+  - ins
+compilers:
+  - name: pdfLaTeX
+    type: compiler
+  - name: XeLaTeX
+    type: compiler
+  - name: LuaLaTeX
+    type: compiler
+paradigms:
+  - declarative
+  - markup
+typing:
+  system: untyped
+  strength: weak
+  inference: none
+  type_checking: runtime
+execution:
+  type:
+    - interpreted
+  runtime_environments:
+    - language-specific runtime
+domains:
+  primary:
+    - typesetting
+    - publishing
+  secondary:
+    - scientific computing
+    - education
+    - mathematics
+platforms:
+  operating_systems:
+    - Windows
+    - macOS
+    - Linux
+    - Unix
+  architectures:
+    - platform-independent
+ecosystem:
+  maturity: very high
+  package_registry: CTAN
+  community_size: large
+  learning_resources: large
+  job_market_demand: low
+complexity:
+  learning_curve: moderate
+  cognitive_load: moderate
+  syntax_complexity: high
+  semantic_complexity: high
+language_features:
+  metaprogramming: true
+  key_features:
+    - macros
+error_handling:
+  primary_mechanism: other
+  features:
+    - error reporting
+package_managers:
+  primary: tlmgr
+  alternatives:
+    - MiKTeX Package Manager
+development_tools:
+  lsps:
+    - TexLab
+  build_systems:
+    - latexmk
+    - arara
+  linters:
+    - ChkTeX
+standard_library:
+  maturity: very high
+  key_areas:
+    - text processing
+    - mathematics
+versioning:
+  release_cycle: fixed schedule
+  backwards_compatibility: very high
+history:
+  inception: 1984-01-01
+  developer:
+    - The LaTeX Project
+  designed_by:
+    - Leslie Lamport
+  logo: https://commons.wikimedia.org/wiki/Special:FilePath/LaTeX%20project%20logo%20bird.svg
+  influenced_by:
+    languages:
+      - TeX
+      - Scribe
+official_website: https://www.latex-project.org/
+official_blog_rss: https://www.latex-project.org/feed.xml
+documentation:
+  quality: high
+  official_sources:
+    - https://www.latex-project.org/help/documentation/
+  community_resources:
+    - https://www.learnlatex.org/
+    - https://www.overleaf.com/learn
+    - https://en.wikibooks.org/wiki/LaTeX
+references:
+  github_topics:
+    - latex
+  wikidata_id: Q5310
+  subreddit: LaTeX
+color: '#3D6117'

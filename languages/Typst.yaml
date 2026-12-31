@@ -1,0 +1,110 @@
+name: Typst
+description: Typst is a markup-based typesetting system for scientific and technical documents, designed as an easier-to-learn alternative to LaTeX. It combines lightweight markup and math syntax with an integrated scripting language. Its incremental compiler produces PDF, PNG, SVG and HTML output.
+category: markup
+status: active
+aliases:
+  - typ
+file_extensions:
+  - typ
+compilers:
+  - name: Typst
+    type: compiler
+    license: Apache-2.0
+    source_url: https://github.com/typst/typst
+    is_reference: true
+paradigms:
+  - markup
+  - declarative
+  - functional
+typing:
+  system: dynamic
+  strength: strong
+  type_checking: runtime
+  type_annotations: none
+execution:
+  type:
+    - interpreted
+  runtime_environments:
+    - language-specific runtime
+    - browser
+domains:
+  primary:
+    - typesetting
+    - publishing
+  secondary:
+    - scientific computing
+    - education
+    - mathematics
+platforms:
+  operating_systems:
+    - Windows
+    - macOS
+    - Linux
+  architectures:
+    - x86-64
+    - ARM64
+    - WebAssembly
+ecosystem:
+  maturity: moderate
+  package_registry: Typst Universe
+  community_size: small
+  learning_resources: small
+  job_market_demand: very low
+complexity:
+  learning_curve: low
+  cognitive_load: low
+  syntax_complexity: low
+  semantic_complexity: moderate
+language_features:
+  key_features:
+    - first-class functions
+    - closures
+    - pure functions
+    - destructuring
+    - named arguments
+    - variadic functions
+    - modules
+error_handling:
+  primary_mechanism: assertions
+  features:
+    - error reporting
+package_managers:
+  primary: Typst Universe
+development_tools:
+  lsps:
+    - Tinymist
+standard_library:
+  key_areas:
+    - text processing
+    - mathematics
+    - graphics
+    - data structures
+    - JSON/XML processing
+    - regular expressions
+    - date/time
+versioning:
+  release_cycle: feature-driven
+  backwards_compatibility: low
+history:
+  inception: 2019-09-24
+  developer:
+    - Typst GmbH
+  designed_by:
+    - Laurenz Mädje
+    - Martin Haug
+  logo: https://commons.wikimedia.org/wiki/Special:FilePath/Typst.svg
+official_website: https://typst.app/
+official_blog_rss: https://typst.app/blog/rss.xml
+documentation:
+  quality: high
+  official_sources:
+    - https://typst.app/docs/
+  community_resources:
+    - https://sitandr.github.io/typst-examples-book/book/
+references:
+  github_topics:
+    - typst
+  wikidata_id: Q117858460
+  subreddit: typst
+  discord: https://discord.gg/2uDybryKPe
+color: '#239dad'

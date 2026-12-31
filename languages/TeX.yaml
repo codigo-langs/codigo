@@ -2,8 +2,6 @@ name: TeX
 description: A typesetting system designed by Donald Knuth for creating high-quality documents with mathematical content. TeX is renowned for its precision in formatting and is the foundation for LaTeX.
 category: markup
 status: active
-aliases:
-  - latex
 file_extensions:
   - tex
   - aux
