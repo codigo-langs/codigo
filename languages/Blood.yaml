@@ -1,0 +1,207 @@
+name: Blood
+description: Blood is a general-purpose language that compiles to native code and WebAssembly. It checks ownership at compile time without a garbage collector or lifetime annotations, and function signatures declare the services they need and the errors they can raise. It is early pre-alpha, with no backward compatibility before 1.0.
+category: programming
+status: experimental
+file_extensions:
+  - blood
+compilers:
+  - name: blood
+    type: compiler
+    license: MIT
+    source_url: https://github.com/anomalyco/blood
+    is_reference: true
+paradigms:
+  - imperative
+  - functional
+  - concurrent
+  - generic
+  - meta-programming
+  - structured
+typing:
+  system: static
+  structural: false
+  strength: strong
+  inference: partial
+  type_checking: compile-time
+  type_coercion: conservative
+  type_annotations: required
+execution:
+  type:
+    - compiled
+  compiles_to:
+    - machine code
+    - WebAssembly
+    - LLVM IR
+  runtime_environments:
+    - native OS process
+    - native binary
+    - browser
+    - WebAssembly
+  performance:
+    startup_time: very fast
+    computation_speed: very fast
+domains:
+  primary:
+    - systems programming
+    - server-side applications
+    - desktop applications
+  secondary:
+    - WebAssembly
+    - user interface
+    - database management
+    - network programming
+platforms:
+  operating_systems:
+    - macOS
+    - Linux
+    - Windows
+    - iOS
+    - Android
+  architectures:
+    - x86-64
+    - ARM64
+    - WebAssembly
+ecosystem:
+  maturity: very low
+  package_registry: none
+  community_size: very small
+  learning_resources: very small
+  job_market_demand: very low
+complexity:
+  learning_curve: high
+  cognitive_load: high
+  syntax_complexity: moderate
+  semantic_complexity: high
+language_features:
+  immutability: partial
+  enums: algebraic
+  metaprogramming: true
+  generics: true
+  c_interop: true
+  pattern_matching: true
+  null_safety: true
+  memory_safety:
+    type: hybrid
+    level: high
+  memory_management:
+    type: RAII
+    implementation: Compile-time ownership and borrow checking with inferred lifetimes, linear types and optional arenas
+    manual_control: true
+  key_features:
+    - ownership system
+    - pattern matching
+    - algebraic data types
+    - type inference
+    - traits/interfaces
+    - generics
+    - contracts
+    - meta-programming
+    - closures
+    - first-class functions
+    - destructuring
+    - string interpolation
+    - hot reload
+    - native FFI
+concurrency:
+  model: threads
+  features:
+    - channels
+    - message passing
+    - thread pools
+    - work stealing
+    - shared memory
+    - atomic operations
+    - task parallelism
+    - data parallelism
+  ease_of_use: high
+error_handling:
+  primary_mechanism: result types
+  features:
+    - custom error types
+    - multiple error types
+    - error propagation
+    - cleanup actions
+    - stack traces
+  stack_traces: true
+  debugging:
+    breakpoints: true
+    step_debugging: true
+package_managers:
+  primary: blood pkg
+popular_frameworks:
+  frontend:
+    - ui
+  backend:
+    - http
+  testing:
+    - blood test
+development_tools:
+  lsps:
+    - blood lsp
+  debugging:
+    - CodeLLDB
+  profiling:
+    - blood profile
+    - blood bench
+  build_systems:
+    - blood build
+  linters:
+    - blood lint
+standard_library:
+  maturity: low
+  key_areas:
+    - file I/O
+    - file system operations
+    - networking
+    - concurrency
+    - data structures
+    - algorithms
+    - text processing
+    - cryptography
+    - JSON/XML processing
+    - date/time
+    - mathematics
+    - compression
+    - serialization
+    - testing
+    - logging
+    - CLI tools
+    - process management
+    - random number generation
+  size: large
+versioning:
+  release_cycle: rapid release
+  backwards_compatibility: very low
+history:
+  inception: 2026-10-31
+  developer:
+    - Anomaly
+  designed_by:
+    - Kit Langton
+  logo: https://raw.githubusercontent.com/anomalyco/blood/dev/docs/assets/blood.svg
+  influenced_by:
+    languages:
+      - Unison
+      - Haskell
+      - Scala
+      - Rust
+      - Zig
+      - TypeScript
+      - Koka
+      - Elm
+      - Swift
+      - Lean
+official_website: https://blood-lang.org/
+documentation:
+  quality: moderate
+  official_sources:
+    - https://github.com/anomalyco/blood/blob/dev/docs/guide/README.md
+    - https://github.com/anomalyco/blood/blob/dev/examples/README.md
+  community_resources:
+    - https://thebookofblood.org/
+    - https://blood.school/
+references:
+  github_topics:
+    - blood
+  discord: https://discord.gg/blood-lang
+color: '#dc1f3a'
